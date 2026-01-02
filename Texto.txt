@@ -1,0 +1,4 @@
+Exercícios 1 ao 5 do Guanabara: Tipos primitivos / Operadores aritméticos.
+
+Hashtag_Aula_02: Strings e Funções de Texto.
+
